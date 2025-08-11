@@ -1,0 +1,14 @@
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\bin\Debug\net8.0\dcit318-assignment3.exe
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\bin\Debug\net8.0\dcit318-assignment3.deps.json
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\bin\Debug\net8.0\dcit318-assignment3.runtimeconfig.json
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\bin\Debug\net8.0\dcit318-assignment3.dll
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\bin\Debug\net8.0\dcit318-assignment3.pdb
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\dcit318-assignment3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\dcit318-assignment3.AssemblyInfoInputs.cache
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\dcit318-assignment3.AssemblyInfo.cs
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\dcit318-assignment3.csproj.CoreCompileInputs.cache
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\dcit318-assignment3.dll
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\refint\dcit318-assignment3.dll
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\dcit318-assignment3.pdb
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\dcit318-assignment3.genruntimeconfig.cache
+C:\Users\Halimatu Sadia\Documents\dcit318-assignment3-11015518\dcit318-assignment3\obj\Debug\net8.0\ref\dcit318-assignment3.dll
